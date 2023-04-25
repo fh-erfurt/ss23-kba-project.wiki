@@ -82,7 +82,7 @@
 > Wie sollen Kunden benachrichtigt werden?
 
 - Knöpfe für Hilfe gibt es weiterhin und werden von uns nicht integriert (analog)
-- Betrifft nur Patienten
+- Betrifft nur Personal
 - Nur Informationen für Patienten über die diese Verantwortlich sind
 - Monitor um Informationen digital anzeigen
 
