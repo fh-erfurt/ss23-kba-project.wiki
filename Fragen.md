@@ -68,3 +68,11 @@
 - Computer mit Login in das System für längerfristiges Arbeiten
 - Tablets in größerer Zahl die von den Verantwortlichen mitgenommen werden können
     - **Web Lösung um alle Geräte abzudecken**
+    - Berechtigungen über Web (RFID, QR Code abklären)
+
+*** 
+
+> Wie sollen die Daten digitalisiert werden? (low prio)
+
+- Datenformat vorgeben -> Externe werden beauftragt für die Digitalisierung
+- Daten werden beim Prozess der Digitalisierung bereits überprüft und verifiziert
