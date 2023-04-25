@@ -47,4 +47,24 @@
 
 ***
 
+> Wie passiert die Kommunikation über freie Plätze zwischen den Einrichtungen momentan?
 
+- Aktuell kein System vorhanden um zu ermitteln, wo freie Betten vorhanden sind (rein telefonisch)
+- Informationen über Auslastung der Station sollen getrackt werden
+- Geplante Aufnahmen zu 80% auslasten um auf Notfälle reagieren zu können
+- Stationen pflegen diese Informationen (Stationsarzt)
+
+***
+
+> Wie integrieren wir die vorhanden Systeme?
+
+- Daten sollen importiert werden und die alten Systeme werden abgeschaltet
+- Umstieg auf neue Infrastruktur
+
+***
+
+> Welche Technik soll benutzt werden?
+
+- Computer mit Login in das System für längerfristiges Arbeiten
+- Tablets in größerer Zahl die von den Verantwortlichen mitgenommen werden können
+    - **Web Lösung um alle Geräte abzudecken**
