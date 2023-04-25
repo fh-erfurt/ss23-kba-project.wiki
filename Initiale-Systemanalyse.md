@@ -7,10 +7,10 @@
 - Ärtze (Externe, Interne)
 - Krankenpfleger
 - Rettungskräfte
-- Datenschutzbeauftragte und Rechtsbeauftragte
+- Datenschutz- und Rechtsbeauftragte
 - Patienten
 - Systemadministratoren
-- Sekräter:innen
+- Sekretär:innen
 - Geschäftsführer
 - Krankenkasse
 - Transportdienst
