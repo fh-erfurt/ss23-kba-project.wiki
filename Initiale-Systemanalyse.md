@@ -3,14 +3,14 @@
 - Einbindung von Untersuchungsdaten verschiedener Diganosesystemen
 - Automatisierung und Vereinfachung von bereits existierenden Workflows
 
-## Stakeholderliste
-- Ärtze
+## Stakeholder
+- Ärtze (Externe, Interne)
 - Krankenpfleger
 - Rettungskräfte
 - Datenschutzbeauftragte und Rechtsbeauftragte
 - Patienten
 - Systemadministratoren
-- Sekräterinnen
+- Sekräter:innen
 - Geschäftsführer
 - Krankenkasse
 - Transportdienst
