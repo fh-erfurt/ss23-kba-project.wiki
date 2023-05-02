@@ -1,6 +1,6 @@
 # Ziele
-- Digitalisierung aller anfallenden Patiendaten mit einfachen Lese- Und Schreibzugriff durch interessierte und autorisierten Stakeholder innerhalb des Klinikenverbundes
-- Einbindung von Untersuchungsdaten verschiedener Diganosesystemen
+- Digitalisierung aller anfallenden Patientendaten mit einfachen Lese- Und Schreibzugriff durch interessierte und autorisierten Stakeholder innerhalb des Klinikverbundes
+- Einbindung von Untersuchungsdaten verschiedener Diagnosesystemen
 - Automatisierung und Vereinfachung von bereits existierenden Workflows
 
 # Stakeholder
@@ -54,9 +54,9 @@ Eine zur Pflege von Patienten ausgebildete Person.
 ## Externe Medizintechnik
 ?
 
-# Klassendiagram
+# Klassendiagramm
 
-# Organigram 
+# Organigramm
 
 # Use Cases
 ## Ärzte (Externe, Interne)
