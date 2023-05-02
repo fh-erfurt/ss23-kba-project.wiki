@@ -60,7 +60,7 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 
 # Use Cases
 ## Ärzte (Externe, Interne)
-- Patientendaten pflegen
+* Patientendaten pflegen
 - Arbeitsplan ansehen
 
 ## Krankenpfleger
@@ -72,18 +72,17 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 - Übersicht Erste-Hilfe-Leistungen übergeben
 
 ## Patiente
-- Krankheitsverlauf ansehen
-- Übersicht eigener Leistungen ansehen
-- Behandlungskosten ansehen
+- Eigene Patientendaten ansehen
+- Übersicht zu zahlender Leistungen ansehen
 - Geplante Termine ansehen
 
 ## Sekretär:innen
-- Liste der Patienten ansehen
+- Organisatorisch relevante Patientendaten ansehen
 - Patiententermine eintragen
 
 ## Geschäftsführer
-- Umsatz ansehen
-- Auslastung ansehen
+- (Anonymisierte?) Übersicht aller Leistungen ansehen
+- Auslastung der Krankenhäuser ansehen
 
 ## Krankenkasse
 - Liste aller Leistungen einsehen
@@ -92,4 +91,4 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 - Patiententransportplan pflegen
 
 ## Systemadmin
-- Audit-Logs prüfen (Bearbeitet)
+- Audit-Logs prüfen
