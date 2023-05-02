@@ -1,9 +1,9 @@
-## Ziele
+# Ziele
 - Digitalisierung aller anfallenden Patiendaten mit einfachen Lese- Und Schreibzugriff durch interessierte und autorisierten Stakeholder innerhalb des Klinikenverbundes
 - Einbindung von Untersuchungsdaten verschiedener Diganosesystemen
 - Automatisierung und Vereinfachung von bereits existierenden Workflows
 
-## Stakeholder
+# Stakeholder
 - Ärzte (Externe, Interne)
 - Krankenpfleger
 - Rettungskräfte
@@ -17,19 +17,19 @@
 - Systemtechniker / Laborpersonal
 - Externe Medizientechnik
 
-## Glossar
-### Ärzte
+# Glossar
+## Ärzte
 Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und Patienten dementsprechend zu behandeln.
 
-### Krankenpfleger
+## Krankenpfleger
 Eine zur Pflege von Patienten ausgebildete Person.
 
-## Klassendiagram
+# Klassendiagram
 
-## Organigram 
+# Organigram 
 
-## Use Cases
-### Ärzte (Externe, Interne)
+# Use Cases
+## Ärzte (Externe, Interne)
 - Patientendaten pflegen
 - Arbeitsplan ansehen
 
