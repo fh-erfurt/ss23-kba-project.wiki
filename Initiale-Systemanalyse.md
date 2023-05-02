@@ -16,3 +16,11 @@
 - Transportdienst
 - Systemtechniker / Laborpersonal
 - Externe Medizientechnik
+
+## Glossar
+
+## Klassendiagram
+
+## Organigram 
+
+## Use Cases
