@@ -18,9 +18,11 @@
 - Externe Medizientechnik
 
 ## Glossar
-**Ärzte** - Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und Patienten dementsprechend zu behandeln.
+### Ärzte
+Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und Patienten dementsprechend zu behandeln.
 
-> **Krankenpfleger** - Eine zur Pflege von Patienten ausgebildete Person.
+### Krankenpfleger
+Eine zur Pflege von Patienten ausgebildete Person.
 
 ## Klassendiagram
 
