@@ -15,7 +15,7 @@
 - Krankenkasse
 - Transportdienst
 - Systemtechniker / Laborpersonal
-- Externe Medizientechnik
+- Externe Medizintechnik
 
 # Glossar
 ## Ärzte
@@ -33,33 +33,33 @@ Eine zur Pflege von Patienten ausgebildete Person.
 - Patientendaten pflegen
 - Arbeitsplan ansehen
 
-Krankenpfleger
+## Krankenpfleger
 - Patientendaten pflegen
 - Arbeitsplan ansehen
 
-Rettungskräfte
+## Rettungskräfte
 - Übergabe an Krankenhaus anmelden
 - Übersicht Erste-Hilfe-Leistungen übergeben
 
-Patiente
+## Patiente
 - Krankheitsverlauf ansehen
 - Übersicht eigener Leistungen ansehen
 - Behandlungskosten ansehen
 - Geplante Termine ansehen
 
-Sekretär:innen
+## Sekretär:innen
 - Liste der Patienten ansehen
 - Patiententermine eintragen
 
-Geschäftsführer
+## Geschäftsführer
 - Umsatz ansehen
 - Auslastung ansehen
 
-Krankenkasse
+## Krankenkasse
 - Liste aller Leistungen einsehen
 
-Transportdienst
+## Transportdienst
 - Patiententransportplan pflegen
 
-Systemadmin
+## Systemadmin
 - Audit-Logs prüfen (Bearbeitet)
