@@ -3,8 +3,6 @@
 - Einbindung von Untersuchungsdaten verschiedener Diagnosesystemen
 - Automatisierung und Vereinfachung von bereits existierenden Workflows
 
-***
-
 # Stakeholder
 - Ärzte (Externe, Interne)
 - Krankenpfleger
@@ -18,8 +16,6 @@
 - Transportdienst
 - Systemtechniker / Laborpersonal
 - Externe Medizintechnik
-
-***
 
 # Glossar
 ## Ärzte
@@ -57,8 +53,6 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 
 ## Externe Medizintechnik
 ?
-
-***
 
 # Use Cases
 ## Ärzte (Externe, Interne)
@@ -104,10 +98,6 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 ## Externe Medizintechnik
 ?
 
-***
-
 # Klassendiagramm
-
-***
 
 # Organigramm
