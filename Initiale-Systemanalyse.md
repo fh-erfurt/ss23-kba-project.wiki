@@ -71,10 +71,16 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 - Übergabe an Krankenhaus anmelden
 - Übersicht Erste-Hilfe-Leistungen übergeben
 
+## Datenschutz- und Rechtsbeauftragte
+?
+
 ## Patiente
 - Eigene Patientendaten ansehen
 - Übersicht zu zahlender Leistungen ansehen
 - Geplante Termine ansehen
+
+## Systemadministratoren
+- Audit-Logs prüfen
 
 ## Sekretär:innen
 - Organisatorisch relevante Patientendaten ansehen
@@ -90,5 +96,8 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 ## Transportdienst
 - Patiententransportplan pflegen
 
-## Systemadmin
-- Audit-Logs prüfen
+## Systemtechniker / Laborpersonal
+?
+
+## Externe Medizintechnik
+?
