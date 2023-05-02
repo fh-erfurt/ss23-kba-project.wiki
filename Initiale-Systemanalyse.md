@@ -4,7 +4,7 @@
 - Automatisierung und Vereinfachung von bereits existierenden Workflows
 
 ## Stakeholder
-- Ärtze (Externe, Interne)
+- Ärzte (Externe, Interne)
 - Krankenpfleger
 - Rettungskräfte
 - Datenschutz- und Rechtsbeauftragte
@@ -18,6 +18,8 @@
 - Externe Medizientechnik
 
 ## Glossar
+**Ärzte** - Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und Patienten dementsprechend zu behandeln.
+**Krankenpfleger** - Eine zur Pflege von Patienten ausgebildete Person.
 
 ## Klassendiagram
 
