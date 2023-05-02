@@ -54,10 +54,6 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 ## Externe Medizintechnik
 ?
 
-# Klassendiagramm
-
-# Organigramm
-
 # Use Cases
 ## Ärzte (Externe, Interne)
 - Patientendaten pflegen
@@ -101,3 +97,7 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 
 ## Externe Medizintechnik
 ?
+
+# Klassendiagramm
+
+# Organigramm
