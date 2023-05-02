@@ -60,8 +60,8 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 
 # Use Cases
 ## Ärzte (Externe, Interne)
-* Patientendaten pflegen
-** Arbeitsplan ansehen
+- Patientendaten pflegen
+- Arbeitsplan ansehen
 
 ## Krankenpfleger
 - Patientendaten pflegen
