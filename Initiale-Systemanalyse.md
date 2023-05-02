@@ -24,6 +24,36 @@ Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und P
 ## Krankenpfleger
 Eine zur Pflege von Patienten ausgebildete Person.
 
+## Rettungskräfte
+?
+
+## Datenschutz- und Rechtsbeauftragte
+?
+
+## Patienten
+?
+
+## Systemadministratoren
+?
+
+## Sekretär:innen
+?
+
+## Geschäftsführer
+?
+
+## Krankenkasse
+?
+
+## Transportdienst
+?
+
+## Systemtechniker / Laborpersonal
+?
+
+## Externe Medizintechnik
+?
+
 # Klassendiagram
 
 # Organigram 
