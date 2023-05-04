@@ -4,24 +4,24 @@
 - Automatisierung und Vereinfachung von bereits existierenden Workflows
 
 # Stakeholder
-- Ärzte (Externe, Interne)
-- Krankenpfleger
+- Ärzt:innen (Externe, Interne)
+- Krankenpfleger:innen
 - Rettungskräfte
 - Datenschutz- und Rechtsbeauftragte
-- Patienten
-- Systemadministratoren
+- Patient:innen
+- Systemadministrator:innen
 - Sekretär:innen
-- Geschäftsführer
+- Geschäftsführer:innen
 - Krankenkasse
 - Transportdienst
-- Systemtechniker / Laborpersonal
+- Systemtechniker:innen / Laborpersonal
 - Externe Medizintechnik
 
 # Glossar
-## Ärzte
+## Ärzt:innen
 Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und Patienten dementsprechend zu behandeln.
 
-## Krankenpfleger
+## Krankenpfleger:innen
 Eine zur Pflege von Patienten ausgebildete Person, welche angeleitet durch einen Arzt medizinische Hilfestellung leisten kann.
 
 ## Rettungskräfte
@@ -30,16 +30,16 @@ Eine ausgebildete Person einer Einrichtung, die bei Unfällen, Katastrophen oder
 ## Datenschutz- und Rechtsbeauftragte
 Eine Person, die von einer unabhängigen Kontrollinstitution beauftragt ist, die Beachtung der vorhandenen Bestimmungen zum Datenschutz zu überwachen.
 
-## Patienten
+## Patient:innen
 Eine Person, die sich in ärztlicher Behandlung befindet.
 
-## Systemadministratoren
+## Systemadministrator:innen
 Eine Person, die für die Betreuung einer Datenverarbeitungsanlage zuständig ist.
 
 ## Sekretär:innen
 Eine Person, die technisch-organisatorische Aufgaben, wie das Organisieren der Arbeitstage und Planen von Patiententerminen erledigt.
 
-## Geschäftsführer
+## Geschäftsführer:innen
 Die Geschäftsführung ist die oberste Leitungsstelle eines Unternehmens. Er oder sie kümmert sich um einen reibungslosen Ablauf der betrieblichen Unternehmensprozesse, ist für den Gesamterfolg des Unternehmens zuständig und übernimmt sämtliche Verantwortungen für dieses.
 
 ## Krankenkasse
@@ -48,14 +48,14 @@ Eine Institution, bei der sich jemand gegen die durch eine Krankheit entstehende
 ## Transportdienst
 Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport von Patienten kümmert.
 
-## Systemtechniker / Laborpersonal
+## Systemtechniker:innen / Laborpersonal
 ?
 
 ## Externe Medizintechnik
 ?
 
 # Use Cases
-## intere Ärzte (Externe, Interne)
+## intere Ärzt:innen (Externe, Interne)
 - Patientendaten pflegen
 - Arbeitsplan ansehen
 - Pa. Daten lesen
@@ -64,15 +64,15 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 - Pa. suchen
 - zusätzliche Daten erstellen
 
-## externe Ärzte
+## externe Ärzt:innen
 - Pa. Daten anfordern
 - Pa. Daten senden
 
-## Krankenpfleger
+## Krankenpfleger:innen
 - Patientendaten pflegen
 - Arbeitsplan ansehen
 
-## Rettungskräfte
+## Rettungskräft:innen
 - Übergabe an Krankenhaus anmelden
 - Übersicht Erste-Hilfe-Leistungen übergeben
 - Pa. Daten lesen
@@ -82,19 +82,19 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 ## Datenschutz- und Rechtsbeauftragte
 ?
 
-## Patiente
+## Patient:innen
 - Eigene Patientendaten ansehen
 - Übersicht zu zahlender Leistungen ansehen
 - Geplante Termine ansehen
 
-## Systemadministratoren
+## Systemadministrator:innen
 - Audit-Logs prüfen
 
 ## Sekretär:innen
 - Organisatorisch relevante Patientendaten ansehen
 - Patiententermine eintragen
 
-## Geschäftsführer
+## Geschäftsführer:innen
 - (Anonymisierte?) Übersicht aller Leistungen ansehen
 - Auslastung der Krankenhäuser ansehen
 
@@ -109,7 +109,7 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 - Übersicht lesen
 - Routen Planung lesen
 
-## Systemtechniker / Laborpersonal
+## Systemtechniker:innen / Laborpersonal
 - Benach. System für Fehler 
 - Backlog einsehen
 
