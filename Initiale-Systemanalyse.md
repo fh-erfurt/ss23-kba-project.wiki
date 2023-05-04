@@ -72,7 +72,7 @@ Eine Gruppe von Personen, die sich um den sicheren und rechtzeitigen Transport v
 - Patientendaten pflegen
 - Arbeitsplan ansehen
 
-## Rettungskräft:innen
+## Rettungskräfte
 - Übergabe an Krankenhaus anmelden
 - Übersicht Erste-Hilfe-Leistungen übergeben
 - Pa. Daten lesen
