@@ -1,3 +1,5 @@
-# interne Ärzte, externe Ärzte, Krankenpfleger und Rettungskräfte 
+# 1. Business Use Case für interne Ärzte, externe Ärzte, Krankenpfleger und Rettungskräfte - Antonia Geschke
 
-![Business-Use-Case Arzt Krankenpfleger Rettungskraft (Geschke) drawio](https://user-images.githubusercontent.com/63967790/236835080-301e62eb-c246-4678-98b8-458e6d92acff.png)
+<p align="center">
+  <img width="700" height="500" src="https://user-images.githubusercontent.com/63967790/236835914-49e769a0-cbdd-4e87-998c-65b75d8388eb.png"
+</p>
