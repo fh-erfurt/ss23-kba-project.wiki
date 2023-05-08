@@ -1,4 +1,3 @@
-# Glossar
 ## Ärzt:innen
 Eine medizinisch ausgebildete Person, die befugt ist, Diagnosen zu stellen und Patienten dementsprechend zu behandeln.
 
